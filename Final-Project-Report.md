@@ -1,13 +1,13 @@
 
-Project Description:
-1. Project Title and Team Members: 
-Project title: 
-Analysis of COVID-19 Impact on the Job Sectors 
-Team Members:
-1) Chaturvedi Devna
-2) Muppalla Gireesh Kumar
-3) Yarava Yugandhar
-4) Gundumogula Mani Sai
+## Project Description:
+## 1. Project Title and Team Members: 
+## Project title: 
+## Analysis of COVID-19 Impact on the Job Sectors 
+## Team Members:
+## 1) Chaturvedi Devna
+## 2) Muppalla Gireesh Kumar
+## 3) Yarava Yugandhar
+## 4) Gundumogula Mani Sai
 ## Introduction:
 The coronavirus outbreak accelerated during March 2020 and continued to spread globally. Certain cities and the communities turned out to be more vulnerable, which critically impacted the workforce. The pandemic has crumpled specific industries. A countries economy has its roots in different sectors. Primarily the cities and various metropolitan areas specialize as they are the hub for multiple industries, for example, Finance in New York, Information Technology in Seattle, and so on. 
 The industries heavily impacted by COVID-19 encompass leisure and hospitality. There were heavy closures in the initial 8 – 10 months, and many workers in various sectors faced the highest unemployment rate. As the economies are still reviving from the pandemic's ripples, there are still many concerns amongst employers, contractors, students, part-time employees about their future in the current market scenario and their place in it. 
@@ -219,14 +219,26 @@ Implementation
 ### Diagrams and Charts depicting the results of Data analysis and exploration
 
 ## Result 1:  We have used matplot lib to display the results obtained by performing Data analysis 
-The pie chart below show the job losses distribution sector wise 
- 
+## The pie chart below show the job losses distribution sector wise 
+
+![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Results/1.png?raw=true) 
+
 ## Result 2: The pie chart displays the percentage of Job loss distribution in various countries
 
-## Result 3: The bar graph below shows the distribution of job losses in US sector wise 
+![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Results/2.png?raw=true)
+
+## Result 3: The bar graph below shows the distribution of job losses in USA sector wise 
+
+![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Results/3.png?raw=true)
+
+![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Results/4.png?raw=true)
+
   
 ## Result 4: Job losses in India sector wise
- 
+
+![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Results/5.png?raw=true)
+
+![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Results/6.png?raw=true)
  
 ## Project Management
 ### Implementation Status Report 
