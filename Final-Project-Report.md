@@ -282,6 +282,9 @@ Loading Data into Solr and implement queries on Solr Mani Sai Gundumogula
 ### Devna Chaturvedi – 25%
 ### Yugandhar Yarava – 25%
 
+## Conclusion:
+### For the project execution we started by collecting data from twitter using Twitter API. After that we used the big data tools to analyze the data and find patterns between job loss, unemployment due to covid-19. The results obtained from the analysis display a strong pattern and impact of covid – 19 related job losses in various sector in countries like India, USA and China. The big data tools used for data analysis Spark, Hadoop – Hive queries and sentiment analysis using matplot library for visualization. 
+
 
 ## Assignment 1 – Story Telling 
 ### Who?
