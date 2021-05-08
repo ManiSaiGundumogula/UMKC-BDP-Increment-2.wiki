@@ -147,36 +147,33 @@ Implementation
 ![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Implementation/10.png?raw=true)
  
 
-
  
-### c) Spark Sql query to determine the loss of jobs in IT sector using tweets data
+### b) Spark Sql query to determine the loss of jobs in IT sector using tweets data
 
 ![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Implementation/12.png?raw=true)
 
-### d) Spark Sql query to determine the impact of unemployment in construction sector using tweets data
+### c) Spark Sql query to determine the impact of unemployment in construction sector using tweets data
 
 ![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Implementation/13.png?raw=true)
  
-### e) Spark Sql query to determine the impact of unemployment in marketing sector using tweets data
+### d) Spark Sql query to determine the impact of unemployment in marketing sector using tweets data
 
 ![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Implementation/14.png?raw=true)
  
-### f) Spark Sql query to determine the impact of unemployment in Pharmaceutical sector using tweets data
+### e) Spark Sql query to determine the impact of unemployment in Pharmaceutical sector using tweets data
 
 ![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Implementation/15.png?raw=true)
  
-### g) Spark Sql query to determine the impact of unemployment in Banking sector using tweets data  
+### f) Spark Sql query to determine the impact of unemployment in Banking sector using tweets data  
 
 ![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Implementation/16.png?raw=true)
 
-### h) Query to determine the location of top 10 tweets
+### g) Query to determine the location of top 10 tweets
 
 ![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Implementation/17.jpg?raw=true)
 
 ![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Implementation/17.jpg?raw=true)
-### b) The count of the tweets is performed using Spark actions and transformations. The query provides the number of job losses in each of the provided sectors as enlisted below. 
 
-![Alt text](https://github.com/ManiSaiGundumogula/UMKC-BDP-Increment-2/blob/main/Final%20Report%20Screenshots/Implementation/11.png?raw=true)
 
 ## Step 2: Perform Sentiment Analysis
 ### a) Sentiment Analysis Graph
